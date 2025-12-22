@@ -1,0 +1,344 @@
+@media(max-width:600px){
+/* responsive nav bar */
+    nav{
+        background:none;
+        order: 2;
+        position: absolute;
+        top: 10px;
+        padding: 10px 15px;
+        width: 90%;
+        .menu{
+            display: none;
+        }
+       .login-btn button{
+            display: none;
+        }
+        .nav-icon{
+            display: block;
+            
+        }
+    }
+
+    /* responsive first section */
+    .Rectangle1{
+    width: 100%;
+    height: 712px;
+    border-radius: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: end;
+    
+    h2 ,p{
+                text-align: start;
+                position: absolute;
+                top: 580px;
+                left: 16px;
+               
+     }
+    h2{
+            font-size: 22px;
+            top: 545px;       
+    }
+    p{
+        width: 80%;
+        height: 25%;
+        font-size: 16px;
+    }
+}
+
+/* responsive searchbar */
+.search-bar{
+width: 97%;
+flex-wrap: wrap;
+position: static;
+button{ 
+      margin-bottom: 15px;
+      h3{
+        font-size: 10px;
+        padding-top: 5px;
+      }
+     
+}
+
+button:nth-child(1){
+width: 48%;    
+}
+button:nth-child(2),button:nth-child(3){
+  width: 48%; 
+}
+
+button:nth-child(4){
+  width: 48%; 
+}
+
+button:nth-child(5){
+    width: 100%;  
+}
+}
+
+/* responsive check */
+.check{
+ width: 100%;
+margin: 2vh 0;
+
+}
+
+.why-choose-us{
+width: 100%;
+height: 296px;
+display: flex;
+flex-direction: column;
+align-items: center;
+
+
+
+h2{
+   font-size: 30px;
+}
+
+
+
+
+.features{
+  
+    .features-child{
+        width: 100%;
+
+        img{
+            margin-right: 30px;
+        }
+         
+
+        .features-content{
+            align-items: center;
+            
+
+        h3{
+                font-size: 19px;
+                        }
+
+        p{
+
+            font-size: 18px;
+            width: 65%;
+        }
+                 }
+    }
+}
+
+}
+
+
+.vacation-part{
+    width: 70%;
+display: block;
+margin: 150vh auto ;
+ p{
+    width: 400px;
+ }
+.vacationimg{
+    flex-direction: column;
+    padding: 10px 14px;
+    align-items: start;
+    
+}
+}
+
+
+
+
+.inspiration{
+    width: 100%;
+    height: 900px;
+    justify-content: space-around;
+
+    .next-trip-imgs{
+        width: 100%;
+        height: 85%;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        gap: 15px;
+    
+    .inspiartion-child1,.inspiartion-child2,.inspiartion-child3{
+        width: 100%;
+    }
+}
+}
+
+
+.hotels{
+width: 465px;
+flex-direction: column;
+align-items: center;
+justify-content: space-around;
+h3{
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        padding-top: 0px;
+        padding-bottom: 15px;
+        position: static;
+
+}
+.hotels-child{
+    width: 90%;
+}
+}
+
+
+.Activites{
+    width: 90%;
+    height: 1200px;
+    margin: 180vh auto 0 ;
+
+    .titlebar{
+    a{
+    display: none;
+    }
+    }
+
+   
+    .Activ-photos{
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+
+        .left{
+            width: 100%;
+            height: 100%;
+            flex-direction: row;
+            gap: 10px;
+            margin: 0;
+            .child{
+                width: 80%;
+                height: 100%;
+               
+            }
+            .child:nth-child(1){
+                background-size: contain;
+                width: 100%;
+                
+            }
+            .child:nth-child(2){
+                  background-size: contain;
+          
+            }
+        }
+        .middle{
+            width: 100%;
+            height: 100%;
+            background-repeat: no-repeat;
+              background-size: contain;
+        }
+        .right{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            .top,.buttom{
+                width: 100%;
+                height: 100%;
+            }
+            .top{
+                background: url(../img/Link\ \(3\).jpg);
+                background-repeat: no-repeat;
+                 background-size: contain;
+              
+            }
+            .buttom{
+                display: flex;
+                 gap: 25px;
+                background-color: white;
+
+                .left{
+                    width: 50%;
+                    height: 100%;
+                    background: url(../img/Link\ \(4\).jpg);
+                     background-size: contain;
+                     background-repeat: no-repeat;
+                    
+                }
+                .right{
+                    width: 100%;
+                    height: 100%;
+                    background:url(../img/Link\ \(5\).jpg);
+                      background-size: contain;
+                      background-repeat: no-repeat;
+                   
+                }
+            }
+        }
+    }
+}
+
+
+.Footprints{
+    height: 500px;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    h2{
+        position: static;
+    }
+        .Footprints-childs{
+        width: 35%;
+        height: 70%;
+        gap: 20px;
+}
+}
+
+.mobile-App-download{
+    width: 92%;
+height: 225px; 
+margin-top: 75vh;
+ overflow: visible;
+ background-size: cover;
+.content-part{
+    width: 100%;
+
+    p{
+        margin-bottom: 6%;
+
+    }
+
+}
+.photo-part{
+display: none;
+
+}
+
+}
+
+footer{
+    width: 100%;
+    height: 1000px;
+    background-color: #FFFFFF;
+    flex-direction: column;
+    flex-wrap: wrap;
+        position: absolute;
+    top: 7710px;
+    left: 0;
+
+    .content{
+        display: none;
+    }
+   .info-part{
+        width: 100%;
+        height:100%; 
+        flex-direction: column;
+        gap: 5px;
+
+         .part{
+            h4{
+              
+                font-weight: 600;
+            }
+
+        }
+        }
+    }
+}
